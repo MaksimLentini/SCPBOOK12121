@@ -1,0 +1,15 @@
+{
+  "name": "city-rp-forum",
+  "version": "1.0.0",
+  "description": "Форум игрового RP-сервера: регистрация, роли, панель управления",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "firebase": "^10.14.1"
+  }
+}
